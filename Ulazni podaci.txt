@@ -1,0 +1,2 @@
+Automobil, ZG532AM, Punto, 2019, 5
+Motocikl, KA232AB, Suzuki, 2022, 650ccm
